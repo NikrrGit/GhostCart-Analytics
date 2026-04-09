@@ -1,0 +1,7 @@
+cat <<EOF > .gitignore
+__pycache__/
+.env
+.DS_Store
+data/
+ghostcart_analytics_pipeline_7314ad0a.plan.md
+EOF
