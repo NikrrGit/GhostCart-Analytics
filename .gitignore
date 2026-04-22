@@ -5,3 +5,4 @@ __pycache__/
 data/
 ghostcart_analytics_pipeline_7314ad0a.plan.md
 EOF
+.venv/
