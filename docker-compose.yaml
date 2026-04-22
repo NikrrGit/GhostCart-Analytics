@@ -14,7 +14,7 @@ services:
       - start
       - --overprovisioned           # run on a shared machine (your Mac)
       - --smp=1                     # use 1 core only — keeps thermals down
-      - --memory=512M               # hard cap on RAM
+      - --memory=768M               # Redpanda internal memory (below cgroup cap below)
       - --reserve-memory=0M
       - --node-id=0
       - --check=false
@@ -31,7 +31,7 @@ services:
     deploy:
       resources:
         limits:
-          memory: 512m
+          memory: 1024m          # cgroup cap — must be > --memory flag above
     healthcheck:
       test: ["CMD", "rpk", "cluster", "info"]
       interval: 10s
